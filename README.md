@@ -1,25 +1,25 @@
-# 👋 Hi, I'm Muhammad Affan Khan
-I am an Electromobility student at FAU Erlangen and i like to try stuff out and practice whatever i like at the moment. I havent uploaded everything here, but i do whenever i get the chance, so dont be alarmed lol. im kinda Passionate about autonomous driving, electric vehicle systems, and simulation and do this stuff with the Skills i got in Python, Simulink, OpenCV, Ansys, SolidWorks or whatever.
----
+# Muhammad Affan Khan
 
-## 🔧 Featured Projects and stuff
+M.Sc. Electromobility-ACES student at FAU Erlangen-Nürnberg, with a B.Sc. in Mechanical Engineering.
+I'm building towards **EV charging and energy systems**: combining engineering models with Python, data and simulation.
 
-Bits and pieces of projects and some random practice that i do for fun.
+## Featured project
 
-EV Powertrain Simulation
-Simulink-based model of an electric drivetrain with regenerative braking
+**[EV Charging Infrastructure Planner](https://github.com/AffanKhan60/ev-charging-infrastructure-planner)**
+Python · SQLite · scikit-learn · Streamlit
+- Analyses 72,000+ real charging sessions from a public research dataset
+- Forecasts charging demand with a Random Forest model, checked against a seasonal baseline
+- Simulates charging sites with queues, grid-power limits and power-sharing connectors, plus Monte Carlo analysis
 
-Lane Detection with OpenCV
-Python pipeline for basic lane detection using video streams
+## Other projects
 
-Parking Path Planner | Python, OpenCV, BFS Algorithm
+- **[EV Powertrain Simulation](https://github.com/AffanKhan60/ev-powertrain-simulation)** (Simulink): inverter, induction motor, drive cycle and regenerative braking
+- **[Lane Detection](https://github.com/AffanKhan60/OpenCV)** (Python, OpenCV, YOLO)
+- **Autonomous Parking Path Planner** (Python, BFS): notebook in this repo
 
-CNC Laser Cutter Design  
-SolidWorks design and fabrication project for a precision laser cutting machine
+## Currently
 
----
+- Master's project: strategies to reduce workload in multi-body simulation (MBS)
+- Learning: electrical energy systems, OCPP and smart charging
 
-## 📫 Let's Connect
-- ✉️ m.affankhan60@gmail.com  
-- 🌐 [LinkedIn](https://www.linkedin.com/in/affan-khan-909b4220a)
-
+📫 m.affankhan60@gmail.com · [LinkedIn](https://www.linkedin.com/in/affan-khan-e-mobility)
