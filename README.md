@@ -25,6 +25,6 @@ Python · asyncio · WebSockets · ocpp
 ## Currently
 
 - Master's project: strategies to reduce workload in multi-body simulation (MBS)
-- Learning: electrical energy systems, OCPP and smart charging
+- Learning: electrical energy systems, smart charging and OCPP 2.0.1
 
 📫 m.affankhan60@gmail.com · [LinkedIn](https://www.linkedin.com/in/affan-khan-e-mobility)
